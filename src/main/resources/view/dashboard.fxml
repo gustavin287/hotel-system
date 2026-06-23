@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="550.0" prefWidth="800.0"
+            xmlns="http://javafx.com/javafx/26"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.hotel.controller.DashboardController">
+
+    <children>
+        <VBox layoutX="0.0" layoutY="0.0"
+              prefWidth="190.0" prefHeight="550.0"
+              spacing="15.0"
+              style="-fx-background-color: #2c3e50; -fx-padding: 20;">
+
+            <children>
+                <Label text="HOTEL SYSTEM"
+                       style="-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;" />
+
+                <Button text="Guests"
+                        prefWidth="150.0"
+                        onAction="#openGuestsScreen" />
+
+                <Button text="Rooms"
+                        prefWidth="150.0"
+                        onAction="#openRoomsScreen" />
+
+                <Button text="Reservations"
+                        prefWidth="150.0"
+                        onAction="#openReservationsScreen" />
+
+                <Button text="Exit"
+                        prefWidth="150.0"
+                        onAction="#handleExit" />
+            </children>
+        </VBox>
+
+        <Label layoutX="250.0" layoutY="40.0"
+               text="Dashboard"
+               style="-fx-font-size: 32px; -fx-font-weight: bold;" />
+
+        <Label layoutX="250.0" layoutY="95.0"
+               text="Hotel room occupancy overview"
+               style="-fx-font-size: 16px;" />
+
+        <Label fx:id="totalRoomsLabel"
+               layoutX="250.0" layoutY="150.0"
+               text="Total rooms: 0"
+               style="-fx-font-size: 16px;" />
+
+        <Label fx:id="availableRoomsLabel"
+               layoutX="250.0" layoutY="185.0"
+               text="Available rooms: 0"
+               style="-fx-font-size: 16px;" />
+
+        <Label fx:id="occupiedRoomsLabel"
+               layoutX="250.0" layoutY="220.0"
+               text="Occupied rooms: 0"
+               style="-fx-font-size: 16px;" />
+
+        <PieChart fx:id="occupancyChart"
+                  layoutX="420.0" layoutY="140.0"
+                  prefHeight="320.0"
+                  prefWidth="330.0" />
+    </children>
+</AnchorPane>

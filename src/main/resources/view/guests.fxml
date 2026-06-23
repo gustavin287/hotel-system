@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="500.0" prefWidth="800.0"
+            xmlns="http://javafx.com/javafx/26"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.hotel.controller.GuestController">
+
+    <children>
+        <Label layoutX="30.0" layoutY="20.0"
+               text="Guest Management"
+               style="-fx-font-size: 26px; -fx-font-weight: bold;" />
+
+        <Label layoutX="30.0" layoutY="80.0" text="Name:" />
+        <TextField fx:id="nameField"
+                   layoutX="100.0" layoutY="75.0"
+                   prefWidth="250.0" />
+
+        <Label layoutX="30.0" layoutY="120.0" text="CPF:" />
+        <TextField fx:id="cpfField"
+                   layoutX="100.0" layoutY="115.0"
+                   prefWidth="250.0" />
+
+        <Label layoutX="30.0" layoutY="160.0" text="Phone:" />
+        <TextField fx:id="phoneField"
+                   layoutX="100.0" layoutY="155.0"
+                   prefWidth="250.0" />
+
+        <Label layoutX="30.0" layoutY="200.0" text="Email:" />
+        <TextField fx:id="emailField"
+                   layoutX="100.0" layoutY="195.0"
+                   prefWidth="250.0" />
+
+        <Button layoutX="390.0" layoutY="75.0"
+                prefWidth="100.0"
+                text="Insert"
+                onAction="#handleInsert" />
+
+        <Button layoutX="390.0" layoutY="115.0"
+                prefWidth="100.0"
+                text="Update"
+                onAction="#handleUpdate" />
+
+        <Button layoutX="390.0" layoutY="155.0"
+                prefWidth="100.0"
+                text="Delete"
+                onAction="#handleDelete" />
+
+        <Button layoutX="390.0" layoutY="195.0"
+                prefWidth="100.0"
+                text="Clear"
+                onAction="#handleClear" />
+
+        <Button layoutX="620.0" layoutY="30.0"
+                prefWidth="120.0"
+                text="Back"
+                onAction="#handleBack" />
+
+        <TableView fx:id="guestTable"
+                   layoutX="30.0" layoutY="260.0"
+                   prefHeight="210.0"
+                   prefWidth="720.0">
+
+            <columns>
+                <TableColumn fx:id="idColumn"
+                             text="ID"
+                             prefWidth="60.0" />
+
+                <TableColumn fx:id="nameColumn"
+                             text="Name"
+                             prefWidth="200.0" />
+
+                <TableColumn fx:id="cpfColumn"
+                             text="CPF"
+                             prefWidth="150.0" />
+
+                <TableColumn fx:id="phoneColumn"
+                             text="Phone"
+                             prefWidth="140.0" />
+
+                <TableColumn fx:id="emailColumn"
+                             text="Email"
+                             prefWidth="170.0" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>
